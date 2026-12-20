@@ -1,5 +1,3 @@
-import utils.transport
-import utils.session
 # a variable is used to store data
 # every datum has a type
 # give your variables appropriate labels or names, identifiers
